@@ -1,0 +1,19 @@
+.kotak {
+    height:140px;
+    background-color: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.text{
+display: flex;
+text-align: center;
+justify-content: right;
+}
+.text>h1{
+margin-left: 20px;
+}
